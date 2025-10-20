@@ -8,7 +8,9 @@ node_modules/
 
 # Production
 /build
+build
 /dist
+dist
 dist-ssr
 *.local
 
